@@ -103,7 +103,3 @@ Retornar HTTP 200 indevidamente mascararia essas falhas e comprometeria a observ
 A API não depende de sessões de usuário para processar as requisições. Os itens são armazenados temporariamente em memória, sem persistência em banco de dados.
 
 Todos os testes foram realizados utilizando dados simulados, sem inclusão de chaves, senhas ou tokens no código-fonte.
-
-## Referência
-
-SILVA, Emely. Módulo 2 — Arquiteturas Distribuídas, Versionamento e APIs REST. Disciplina de Computação em Nuvem. Prática Guiada 2 — Lab 1, páginas 2 e 3.
