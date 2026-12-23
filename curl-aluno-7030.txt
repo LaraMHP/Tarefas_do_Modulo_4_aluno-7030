@@ -1,0 +1,53 @@
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying [::1]:8080...
+* Immediate connect fail for ::1: Cannot assign requested address
+*   Trying 127.0.0.1:8080...
+* Connected to localhost (127.0.0.1) port 8080
+> GET /health HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.5.0
+> Accept: */*
+> 
+< HTTP/1.1 200 OK
+< Server: Werkzeug/3.1.9 Python/3.12.3
+< Date: Tue, 22 Dec 2026 16:14:13 GMT
+< Content-Type: application/json
+< Content-Length: 40
+< Connection: close
+< 
+{ [40 bytes data]
+100    40  100    40    0     0  12503      0 --:--:-- --:--:-- --:--:-- 13333
+* Closing connection
+{"aluno_id":"aluno-7030","status":"ok"}
+* Host localhost:8080 was resolved.
+* IPv6: ::1
+* IPv4: 127.0.0.1
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0*   Trying [::1]:8080...
+* Immediate connect fail for ::1: Cannot assign requested address
+*   Trying 127.0.0.1:8080...
+* Connected to localhost (127.0.0.1) port 8080
+> PUT /itens/aluno-7030 HTTP/1.1
+> Host: localhost:8080
+> User-Agent: curl/8.5.0
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 2
+> 
+} [2 bytes data]
+< HTTP/1.1 400 BAD REQUEST
+< Server: Werkzeug/3.1.9 Python/3.12.3
+< Date: Tue, 22 Dec 2026 16:14:13 GMT
+< Content-Type: application/json
+< Content-Length: 36
+< Connection: close
+< 
+{ [36 bytes data]
+100    38  100    36  100     2  11464    636 --:--:-- --:--:-- --:--:-- 12666
+* Closing connection
+{"erro":"campo 'nome' obrigatorio"}
